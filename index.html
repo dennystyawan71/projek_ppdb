@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK YPIS MAJU - Pendaftaran Siswa Baru 2024</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+        }
+        
+        .card-jurusan {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .card-jurusan:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            border-radius: 50px;
+            padding: 15px 20px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            color: white;
+            text-decoration: none;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 4px 25px rgba(37, 211, 102, 0.6); }
+            100% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+        }
+        
+        .form-section {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+        
+        .jurusan-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 50px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-graduation-cap me-2"></i>SMK YPIS MAJU BINJAI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jurusan">Jurusan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pendaftaran">Pendaftaran</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Selamat Datang di Smk Ypis Maju</h1>
+                    <p class="lead mb-4">Bergabunglah dengan sekolah terbaik untuk masa depan yang cerah. Kami menawarkan pendidikan berkualitas dengan fasilitas modern dan tenaga pengajar profesional.</p>
+                    <a href="#pendaftaran" class="btn btn-primary btn-lg me-3">Daftar Sekarang</a>
+                    <a href="#jurusan" class="btn btn-outline-light btn-lg">Lihat Jurusan</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <i class="fas fa-school" style="font-size: 15rem; opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jurusan Section -->
+    <section id="jurusan" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Jurusan Unggulan Kami</h2>
+                    <p class="lead text-muted mb-5">Pilih jurusan yang sesuai dengan minat dan bakat Anda</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Teknik Komputer & Jaringan</h4>
+                        <p class="text-muted">Pelajari teknologi komputer, jaringan, dan sistem informasi untuk menjadi teknisi IT profesional.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Pemrograman Web</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Administrasi Jaringan</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Hardware & Software</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h4>Teknik Kendaraan Ringan</h4>
+                        <p class="text-muted">Kuasai teknologi otomotif modern dan menjadi mekanik profesional yang handal.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Mesin Kendaraan</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Sistem Kelistrikan</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Teknologi Injeksi</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h4>Akuntansi & Keuangan</h4>
+                        <p class="text-muted">Pelajari ilmu akuntansi dan manajemen keuangan untuk berkarir di dunia bisnis.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Pembukuan</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Perpajakan</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Analisis Keuangan</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h4>Tata Boga</h4>
+                        <p class="text-muted">Kembangkan kreativitas kuliner dan menjadi chef profesional yang berpengalaman.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Masakan YPIS MAJU</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Pastry & Bakery</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Food Presentation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                        <h4>Tata Kecantikan</h4>
+                        <p class="text-muted">Pelajari seni kecantikan dan menjadi beautician profesional yang terampil.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Perawatan Wajah</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Tata Rias</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Hair Styling</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-jurusan h-100 text-center p-4">
+                        <div class="jurusan-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h4>Bisnis Daring & Pemasaran</h4>
+                        <p class="text-muted">Kuasai strategi pemasaran digital dan e-commerce untuk era digital.</p>
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-check text-success me-2"></i>Digital Marketing</li>
+                            <li><i class="fas fa-check text-success me-2"></i>E-Commerce</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Social Media</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Pendaftaran -->
+    <section id="pendaftaran" class="form-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title">Formulir Pendaftaran Siswa Baru</h2>
+                        <p class="lead text-muted">Isi formulir di bawah ini untuk mendaftar sebagai siswa baru</p>
+                    </div>
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-5">
+                            <form id="registrationForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nama Lengkap *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">NISN</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Tempat Lahir *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Tanggal Lahir *</label>
+                                        <input type="date" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Jenis Kelamin *</label>
+                                        <select class="form-select" required>
+                                            <option value="">Pilih Jenis Kelamin</option>
+                                            <option value="L">Laki-laki</option>
+                                            <option value="P">Perempuan</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Agama *</label>
+                                        <select class="form-select" required>
+                                            <option value="">Pilih Agama</option>
+                                            <option value="Islam">Islam</option>
+                                            <option value="Kristen">Kristen</option>
+                                            <option value="Katolik">Katolik</option>
+                                            <option value="Hindu">Hindu</option>
+                                            <option value="Buddha">Buddha</option>
+                                            <option value="Konghucu">Konghucu</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Alamat Lengkap *</label>
+                                        <textarea class="form-control" rows="3" required></textarea>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">No. Telepon Siswa</label>
+                                        <input type="tel" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Email</label>
+                                        <input type="email" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nama Ayah *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nama Ibu *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Pekerjaan Ayah</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Pekerjaan Ibu</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">No. Telepon Orang Tua *</label>
+                                        <input type="tel" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Asal Sekolah *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Jurusan Pilihan *</label>
+                                        <select class="form-select" required>
+                                            <option value="">Pilih Jurusan</option>
+                                            <option value="TKJ">Teknik Komputer & Jaringan</option>
+                                            <option value="TKR">Teknik Kendaraan Ringan</option>
+                                            <option value="AKL">Akuntansi & Keuangan</option>
+                                            <option value="TB">Tata Boga</option>
+                                            <option value="TK">Tata Kecantikan</option>
+                                            <option value="BDP">Bisnis Daring & Pemasaran</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 mt-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="agreement" required>
+                                            <label class="form-check-label" for="agreement">
+                                                Saya menyatakan bahwa data yang saya isi adalah benar dan dapat dipertanggungjawabkan.
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 text-center mt-4">
+                                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                                            <i class="fas fa-paper-plane me-2"></i>Kirim Pendaftaran
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4><i class="fas fa-school me-2"></i>SMK YPIS MAJU</h4>
+                    <p>Sekolah Menengah Kejuruan terbaik dengan fasilitas modern dan tenaga pengajar profesional.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Kontak Kami</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>Jl.jati karya .kec.binjai utara.kota binjai</p>
+                    <p><i class="fas fa-phone me-2"></i>083140137893</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@ypis maju binjai.sch.id</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Jam Operasional</h5>
+                    <p>Senin - Jumat: 07:00 - 16:00</p>
+                    <p>Sabtu: 07:00 - 12:00</p>
+                    <p>Minggu: Tutup</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 SMK ypis maju. All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href=https://wahatsapp.com/send?phone="6283140137893""_blank"Chat WhatsApp
+       class="whatsapp-btn"
+       target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp me-2"></i>Chat WhatsApp
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling untuk navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simulasi pengiriman form
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Mengirim...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert('Terima kasih! Pendaftaran Anda telah berhasil dikirim. Tim kami akan menghubungi Anda segera.');
+                this.reset();
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+
+        // Navbar active state
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98831c7f63d15af9',t:'MTc1OTM5NjY5NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
